@@ -1,0 +1,15 @@
+variable "environment" { type = string }
+variable "vpc_id" { type = string }
+variable "public_subnet_ids" { type = list(string) }
+variable "private_subnet_ids" { type = list(string) }
+variable "alb_security_group_id" { type = string }
+variable "ec2_security_group_id" { type = string }
+variable "instance_type" { type = string }
+variable "ami_id" { type = string }
+variable "min_size" { type = number }
+variable "max_size" { type = number }
+variable "desired_capacity" { type = number }
+variable "ecr_image_uri" { type = string }
+variable "log_group_name" { type = string }
+variable "mongodb_uri_ssm_path" { type = string }
+variable "redis_endpoint" { type = string }
